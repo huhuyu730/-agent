@@ -1,0 +1,34 @@
+{
+  "session_id": "test-session-2",
+  "history": [
+    {
+      "role": "user",
+      "content": "我要转人工"
+    },
+    {
+      "role": "assistant",
+      "content": "检测到需要人工介入，已为你转接人工客服。"
+    },
+    {
+      "role": "user",
+      "content": "我要转人工"
+    },
+    {
+      "role": "assistant",
+      "content": "检测到需要人工介入，已为你转接人工客服。"
+    }
+  ],
+  "memory": {
+    "last_intent": "handoff",
+    "last_route": [
+      "handoff"
+    ]
+  },
+  "profile": {
+    "name": "unknown",
+    "age": null,
+    "gender": null,
+    "city": null,
+    "interests": []
+  }
+}

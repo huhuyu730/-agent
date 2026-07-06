@@ -1,0 +1,50 @@
+{
+  "session_id": "web-session",
+  "history": [
+    {
+      "role": "user",
+      "content": "30岁男性，30万保额重疾险保费"
+    },
+    {
+      "role": "assistant",
+      "content": "已为你计算安心保终身重疾险的参考保费，预计为 4050.0 元；合规校验结果：常规健康告知通过后可投保。"
+    },
+    {
+      "role": "user",
+      "content": "35岁男性，30万保额重疾险保费"
+    },
+    {
+      "role": "assistant",
+      "content": "已为你计算安心保终身重疾险的参考保费，预计为 4455.0 元；合规校验结果：常规健康告知通过后可投保。"
+    },
+    {
+      "role": "user",
+      "content": "35岁女性，30万保额重疾险保费"
+    },
+    {
+      "role": "assistant",
+      "content": "已为你计算安心保终身重疾险的参考保费，预计为 4455.0 元；合规校验结果：常规健康告知通过后可投保。"
+    },
+    {
+      "role": "user",
+      "content": "35岁女性"
+    },
+    {
+      "role": "assistant",
+      "content": "我已经接收到你的问题，可以继续补充场景信息，我会帮你拆解。"
+    }
+  ],
+  "memory": {
+    "last_intent": "faq",
+    "last_route": [
+      "kb_search"
+    ]
+  },
+  "profile": {
+    "name": "unknown",
+    "age": 35,
+    "gender": "female",
+    "city": null,
+    "interests": []
+  }
+}

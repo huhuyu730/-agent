@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insurance-agent-demo"
+version = "0.1.0"
+description = "A resume-ready end-to-end Agent project for insurance sales"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn>=0.29"
+]
+
+[project.scripts]
+agent-demo = "agent_app.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

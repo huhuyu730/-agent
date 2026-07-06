@@ -1,0 +1,66 @@
+{
+  "session_id": "demo-session",
+  "history": [
+    {
+      "role": "user",
+      "content": "30岁男性，想算30万保额的重疾险保费"
+    },
+    {
+      "role": "assistant",
+      "content": "已为你计算安心保终身重疾险的参考保费，预计为 4050.0 元；合规校验结果：常规健康告知通过后可投保。"
+    },
+    {
+      "role": "user",
+      "content": "这个产品退保多久到账"
+    },
+    {
+      "role": "assistant",
+      "content": "已为你检索相关产品，你可以继续补充预算、年龄和保障需求。"
+    },
+    {
+      "role": "user",
+      "content": "我要转人工"
+    },
+    {
+      "role": "assistant",
+      "content": "检测到需要人工介入，已为你转接人工客服。"
+    },
+    {
+      "role": "user",
+      "content": "30岁男性，想算30万保额的重疾险保费"
+    },
+    {
+      "role": "assistant",
+      "content": "已为你计算安心保终身重疾险的参考保费，预计为 4050.0 元；合规校验结果：常规健康告知通过后可投保。"
+    },
+    {
+      "role": "user",
+      "content": "这个产品退保多久到账"
+    },
+    {
+      "role": "assistant",
+      "content": "已为你检索相关产品，你可以继续补充预算、年龄和保障需求。"
+    },
+    {
+      "role": "user",
+      "content": "我要转人工"
+    },
+    {
+      "role": "assistant",
+      "content": "检测到需要人工介入，已为你转接人工客服。"
+    }
+  ],
+  "memory": {
+    "last_intent": "handoff",
+    "last_route": [
+      "handoff"
+    ]
+  },
+  "profile": {
+    "name": "unknown",
+    "age": 30,
+    "gender": "male",
+    "city": null,
+    "interests": []
+  }
+}

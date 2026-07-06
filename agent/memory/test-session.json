@@ -1,0 +1,36 @@
+{
+  "session_id": "test-session",
+  "history": [
+    {
+      "role": "user",
+      "content": "30岁男性，想算30万保额的重疾险保费"
+    },
+    {
+      "role": "assistant",
+      "content": "已为你计算安心保终身重疾险的参考保费，预计为 4050.0 元；合规校验结果：常规健康告知通过后可投保。"
+    },
+    {
+      "role": "user",
+      "content": "30岁男性，想算30万保额的重疾险保费"
+    },
+    {
+      "role": "assistant",
+      "content": "已为你计算安心保终身重疾险的参考保费，预计为 4050.0 元；合规校验结果：常规健康告知通过后可投保。"
+    }
+  ],
+  "memory": {
+    "last_intent": "quote",
+    "last_route": [
+      "kb_search",
+      "premium_calc",
+      "compliance_check"
+    ]
+  },
+  "profile": {
+    "name": "unknown",
+    "age": 30,
+    "gender": "male",
+    "city": null,
+    "interests": []
+  }
+}

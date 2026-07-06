@@ -1,0 +1,27 @@
+{
+  "products": [
+    {
+      "name": "安心保终身重疾险",
+      "type": "重疾险",
+      "premium_rate": 0.0135,
+      "entry_age_min": 18,
+      "entry_age_max": 55,
+      "coverage_note": "30万保额起投",
+      "compliance": "常规健康告知通过后可投保"
+    },
+    {
+      "name": "畅行车险Pro",
+      "type": "车险",
+      "premium_rate": 0.082,
+      "entry_age_min": 18,
+      "entry_age_max": 70,
+      "coverage_note": "支持交强险+商业险组合",
+      "compliance": "车辆信息需与行驶证一致"
+    }
+  ],
+  "faq": {
+    "退保多久到账": "一般 3 到 7 个工作日到账，具体以保险公司流程为准。",
+    "保费怎么计算": "保费通常由产品类型、年龄、保额、历史风险和附加责任共同决定。"
+  }
+}
+
